@@ -2618,7 +2618,7 @@ def main():
                         f'<div class="alert alert-info">⏳ {lbl}</div>',
                         unsafe_allow_html=True
                     )
-                    prog.progress((si+1)*10)
+                    prog.progress(min(int((si + 1) * 10), 100))  
                 run_cleaning()
                 prog.progress(100)
                 box.markdown(
